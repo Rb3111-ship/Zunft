@@ -193,48 +193,8 @@ docs/                 Project guide, test plan, price research, advisor question
 
 ---
 
-## Getting started
-
-### Prerequisites
-Flutter SDK, Android SDK + JDK 17, Node.js, the Supabase CLI, and API keys for Gemini and Deepgram (server side only). On Windows, Developer Mode must be on for Flutter plugins.
-
-### Run the app locally
-```bash
-cd zunft_app
-flutter pub get
-flutter test
-supabase start            # local Supabase; copy .env.example to supabase/functions/.env
-flutter run --dart-define=SUPABASE_URL=http://10.0.2.2:54321 \
-            --dart-define=SUPABASE_ANON_KEY=<anon key>
-```
-The Android emulator reaches your PC at `10.0.2.2`.
-
-### Deploy the backend
-```bash
-supabase link --project-ref <ref>
-supabase db push                       # applies all migrations
-supabase secrets set GEMINI_API_KEY=... DEEPGRAM_API_KEY=... LLM_MODEL=gemini-3.5-flash-lite
-supabase functions deploy process-capture
-supabase functions deploy notify-appointment --no-verify-jwt
-supabase functions deploy purge-recordings --no-verify-jwt
-```
-Push notifications additionally need a Firebase project (`google-services.json` in `zunft_app/android/app/`, not committed) and the secrets `FCM_SERVICE_ACCOUNT_B64` and `NOTIFY_SECRET`.
-
-### Build the APK
-```bash
-flutter build apk --release --dart-define=SUPABASE_URL=<url> --dart-define=SUPABASE_ANON_KEY=<anon key>
-```
-Or let GitHub build it: set the repository variables `SUPABASE_URL` and `SUPABASE_ANON_KEY`, then run **Actions → CI** and download the `zunft-android-apk` artifact.
-
-### Tests
-| Suite | Command |
-|---|---|
-| App (630) | `cd zunft_app && flutter test` |
-| SQL: RLS, numbering, immutability (125) | `cd supabase/tests && npm install && npm test` |
-| Edge Function logic (48) | `cd supabase/functions && deno test _shared/` |
-
-After changing tables in `app_database.dart`, regenerate Drift and bump `schemaVersion`:
-`dart run build_runner build --delete-conflicting-outputs`
+## Seeing it run
+The source is shared so it can be read and reviewed. Running Zunft needs a private backend, API keys and a Firebase project that are not part of this repository. A live demo on a phone is available on request.
 
 ---
 
