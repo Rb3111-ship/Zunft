@@ -6,7 +6,7 @@ Zunft is a mobile back office for German craft businesses (*Handwerk*): plumbers
 
 Built for the self-employed craftsman up to a firm of about ten people. The app speaks German by default and 12 other languages for the crew.
 
-> 📊 New here? The slide deck [`docs/Zunft_Overview.pptx`](docs/Zunft_Overview.pptx) walks through the whole project in plain language.
+> 📊 New here? The slide deck [`Zunft_Overview.pptx`](Zunft_Overview.pptx) walks through the whole project in plain language.
 
 ---
 
@@ -177,7 +177,7 @@ supabase/
   migrations/         31 SQL migrations: schema, RLS, triggers, RPCs
   functions/          Edge Functions + shared logic (draft, receipt, push, spoken)
   tests/              SQL tests (RLS, numbering, immutability, subscription)
-docs/                 Project guide, test plan, price research, advisor questions
+Zunft_Overview.pptx   The project explained in slides
 ```
 
 ---
@@ -189,7 +189,7 @@ docs/                 Project guide, test plan, price research, advisor question
 3. **Issued is final.** No deleting or editing issued documents; corrections go through cancellation.
 4. **Offline is normal.** Basements and building sites have no signal.
 5. **The database enforces the rules.** Permissions, locks and limits live in Postgres, not only in the UI.
-6. **Honest about the law.** Tax and legal behaviour are documented as proposals with open questions for a tax advisor and a lawyer (`docs/Zunft_Steuerberater`), not claimed as certified.
+6. **Honest about the law.** Tax and legal behaviour are documented as proposals with open questions for a tax advisor and a lawyer, not claimed as certified.
 
 ---
 
@@ -198,12 +198,8 @@ The source is shared so it can be read and reviewed. Running Zunft needs a priva
 
 ---
 
-## Documentation
-- `docs/Zunft_Overview.pptx`: the project explained in slides
-- `docs/Zunft_Guide`: project guide (what it is, how it works)
-- `docs/Zunft_Tests`: test plan for real phones (checks N1-N60)
-- `docs/Zunft_Preise`: price research and proposal
-- `docs/Zunft_Steuerberater`: open questions for the tax advisor and lawyer
+## Presentation
+[`Zunft_Overview.pptx`](Zunft_Overview.pptx): the whole project explained in 26 slides.
 
 ## Roadmap
 Multi-page receipts merged into one · Stripe billing webhook · customer portal · WhatsApp intake · mileage log · iOS release.
