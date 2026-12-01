@@ -204,7 +204,6 @@ The source is shared so it can be read and reviewed. Running Zunft needs a priva
 - `docs/Zunft_Tests`: test plan for real phones (checks N1-N60)
 - `docs/Zunft_Preise`: price research and proposal
 - `docs/Zunft_Steuerberater`: open questions for the tax advisor and lawyer
-- `ZUNFT_BUILD_PLAN.md`: the original product brief
 
 ## Roadmap
 Multi-page receipts merged into one · Stripe billing webhook · customer portal · WhatsApp intake · mileage log · iOS release.
