@@ -163,7 +163,7 @@ flowchart TB
 | Backend | Supabase Postgres (RLS, triggers, `SECURITY DEFINER` RPCs, `pg_cron`, `pg_net`, Vault), Storage, Auth |
 | Server logic | Deno Edge Functions (TypeScript) |
 | AI | Deepgram Nova-2 (German STT), Gemini (`gemini-3.5-flash-lite`) with JSON response schemas |
-| Quality | GitHub Actions CI: `flutter analyze`, `flutter test`, Deno tests, SQL tests, and an Android APK build |
+| Quality | `flutter analyze`, 630 app tests, 125 SQL tests, 48 Deno tests, Mustang e-invoice validation |
 
 ### Repository layout
 ```

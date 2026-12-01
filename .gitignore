@@ -20,3 +20,12 @@ Thumbs.db
 supabase/tests/node_modules/
 # Firebase client configuration: kept on the developer machine (a copy is in the secrets folder)
 zunft_app/android/app/google-services.json
+
+# Private working notes and build pipeline: kept on the developer machine only
+CLAUDE.md
+.github/
+# Temporary design and documentation drafts
+SDD_RoadTrip.pdf
+docs/Zunft_Design_Spec.*
+# Office lock files
+~$*
